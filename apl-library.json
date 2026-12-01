@@ -1,0 +1,20 @@
+{
+  "name": "geopy",
+  "package": "geopy",
+  "version": "1.0.0",
+  "title": "مكتبة geopy — الإحداثيات للغة APL",
+  "description": "الإحداثيات. كلمات عربية للغة APL تلف حزمة geopy.",
+  "entry": "geopy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "geopy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "geopy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-geopy"
+}
